@@ -6,4 +6,4 @@ public class Largest_Element {
         }
         return max;
     }
-}
+};
